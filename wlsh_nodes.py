@@ -1997,9 +1997,4 @@ NODE_CLASS_MAPPINGS = {
     #IO
     "Image Save with Prompt (WLSH)": WLSH_Image_Save_With_Prompt,
     "Image Save with Prompt/Info (WLSH)": WLSH_Image_Save_With_Prompt_Info,
-    "Image Save with Prompt File (WLSH)": WLSH_Image_Save_With_File,
-    "Image Save with Prompt/Info File (WLSH)": WLSH_Image_Save_With_File_Info,
-    "Save Prompt (WLSH)": WLSH_Save_Prompt_File,
-    "Save Prompt/Info (WLSH)": WLSH_Save_Prompt_File_Info,
-    "Save Positive Prompt(WLSH)": WLSH_Save_Positive_Prompt_File
 }
